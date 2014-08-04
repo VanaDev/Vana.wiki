@@ -1,5 +1,5 @@
 == Windows Setup Guide ==
-# ''Get source code''<br/>Simply clone the [[Git repository|https://github.com/LazyBui/Vana]] to a local folder on your machine.
+# ''Get source code''<br/>Simply clone the [[Git repository|https://github.com/VanaDev/Vana]] to a local folder on your machine.
 # ''Download and install Visual Studio 2013''<br/>The Express for Windows Desktop product is free and Vana compiles perfectly fine with it. Vana will also build fine on paid editions. You can obtain the free edition [[web installer|http://go.microsoft.com/?linkid=9832280]] or the [[DVD ISO|http://go.microsoft.com/?linkid=9832270]].
 # ''[[Download and install MySQL 5.5.38 for Win32 (x86/32-bit)|https://dev.mysql.com/downloads/file.php?id=452279]]''
 #* [[Installing MySQL|Detailed installation instructions]] - '''these are important. Do not skip them.'''
