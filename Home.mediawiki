@@ -1,4 +1,5 @@
 === News ===
+* '''4 AUG 2014''': Setting up an umbrella organization for Vana-related projects.
 * '''14 JUN 2014''': Beginning to set up wiki. Lots of documentation to do.
 
 === Getting Started ===
