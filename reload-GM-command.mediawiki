@@ -1,0 +1,9 @@
+=== reload ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><${all | items | drops | mobs | beauty | shops | scripts | reactors | pets | quests | skills}></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Forces a reload of MCDB data for all channels on the current world.

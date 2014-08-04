@@ -1,0 +1,9 @@
+=== spawn & summon ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#mob ID> [#amount]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Spawns the specified amount of the specified mob. Amount defaults to 1 if unspecified. Maximum that may be spawned at once is 1000.

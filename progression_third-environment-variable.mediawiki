@@ -1,0 +1,6 @@
+=== progression_third ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': number
+
+'''Notes''': A constant value that represents 3rd job progression.

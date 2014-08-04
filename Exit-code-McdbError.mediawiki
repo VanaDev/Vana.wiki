@@ -1,0 +1,1 @@
+'''McdbError''' occurs when the [[database.lua#datadb|datadb]] is configured to connect to a database that does not actually contain MCDB.

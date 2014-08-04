@@ -1,0 +1,10 @@
+=== map ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>[{$</nowiki>[[gm command map string|map string]]<nowiki> | #map ID}] [$portal]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Warps you to the specified map and portal.
+

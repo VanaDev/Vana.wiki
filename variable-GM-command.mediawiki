@@ -1,0 +1,9 @@
+=== variable ===
+
+'''Category''': [[GM-command-reference#information|Information]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><$variable name></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Displays the value for the specified player variable. If the value is blank/doesn't exist, it will display an error.

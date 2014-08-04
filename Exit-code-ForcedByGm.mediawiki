@@ -1,0 +1,1 @@
+'''ForcedByGm''' occurs when a GM uses the [[shutdown GM command]].

@@ -1,0 +1,9 @@
+=== addsp ===
+
+'''Category''': [[GM-command-reference#player-modification|Player Modification]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#skill ID> [#skill points]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Adds the specified quantity of SP to the specified skill. This will not modify the maximum SP. For that, see the [[maxsp GM command]]. If the SP argument is omitted, a default value of 1 is used.

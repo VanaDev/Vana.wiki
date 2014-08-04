@@ -1,0 +1,6 @@
+=== line_thief ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': number
+
+'''Notes''': A constant value that represents the thief job line.

@@ -1,0 +1,1 @@
+'''McdbLocaleIncompatible''' occurs when the MCDB database is set up for a different locale or test server status than the source code is expecting. For example, if Vana is set up for GMS and MCDB is dumped for KMS.

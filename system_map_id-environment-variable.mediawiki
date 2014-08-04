@@ -1,0 +1,6 @@
+=== system_map_id ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': number
+
+'''Notes''': The map identifier of a reactor script.

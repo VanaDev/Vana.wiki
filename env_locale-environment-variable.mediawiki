@@ -1,0 +1,16 @@
+=== env_locale ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': string
+
+'''Notes''': A constant value that contains the game locale property of the executing server. Valid values:
+
+* [[locale_global environment variable|global]]
+* [[locale_korea environment variable|korea]]
+* [[locale_japan environment variable|japan]]
+* [[locale_china environment variable|china]]
+* [[locale_europe environment variable|europe]]
+* [[locale_thailand environment variable|thailand]]
+* [[locale_taiwan environment variable|taiwan]]
+* [[locale_sea environment variable|sea]]
+* [[locale_brazil environment variable|brazil]]

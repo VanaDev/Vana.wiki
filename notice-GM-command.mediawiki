@@ -1,0 +1,9 @@
+=== notice ===
+
+'''Category''': [[GM-command-reference#messaging|Messaging]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><${notice | box | red | blue}> <$message></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Displays a message in the specified style to every player on the current channel.

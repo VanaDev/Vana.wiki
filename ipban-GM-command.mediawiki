@@ -1,0 +1,9 @@
+=== ipban ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><$character name> <#</nowiki>[[GM command ban reason|ban reason]]<nowiki>></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-3|3]]
+
+'''Notes''': Permanently bans a specified player's IP. Does not ban the account for various reasons. Raw IP banning is unsupported at this time. The player, if connected, will be disconnected.

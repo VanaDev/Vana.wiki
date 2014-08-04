@@ -1,0 +1,9 @@
+=== job ===
+
+'''Category''': [[GM-command-reference#player-modification|Player Modification]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><{$</nowiki>[[gm command job string|job string]]<nowiki> | #job ID}></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Sets your current job.

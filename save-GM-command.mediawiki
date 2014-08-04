@@ -1,0 +1,9 @@
+=== save ===
+
+'''Category''': [[GM-command-reference#player-modification|Player Modification]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>N/A</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Saves your stats.

@@ -1,0 +1,9 @@
+=== gmchat ===
+
+'''Category''': [[GM-command-reference#messaging|Messaging]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>N/A</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Toggles [[GM-handbook#GM_Chat_Mode|GM chat mode]] on or off. It can be on or off by default depending on server configuration.

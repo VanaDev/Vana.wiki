@@ -1,1 +1,33 @@
-Welcome to the Vana wiki!
+=== News ===
+* '''14 JUN 2014''': Beginning to set up wiki. Lots of documentation to do.
+
+=== Getting Started ===
+* [[Windows setup guide|Setup Windows]]
+* [[POSIX setup guide|Setup POSIX]]
+* [[Configuration|Server Configuration]]
+* [[Bug reporting|Bug Reporting]]
+* [[Common setup problems|Common Problems]]
+
+=== GM Handbook ===
+* [[GM command reference|Full Command Reference (By Category)]]
+* [[GM command reference by level|Full Command Reference (By GM Level)]]
+* [[GM handbook|Useful Information]]
+
+=== Developer Handbook ===
+* [[Developer handbook|Useful Information]]
+* [[Interserver communication|Interserver Communication]]
+* [[Code style guidelines|Code Style Guidelines]]
+* [[Contribution information|Contribution Information]]
+* [[Windows library pack|Windows Library Pack]]
+
+=== Server Operator Handbook ===
+* [[Server operator handbook|Useful Information]]
+* [[Error code reference|Error Code Reference]]
+* [[Known issues|Known Issues]]
+* [[Unimplemented features|Unimplemented Features]]
+
+=== Lua API Reference ===
+* [[Lua API reference versioning|Versioning Explanation]]
+* [[Lua API reference (latest)|Full API Reference]]
+* [[Lua instance reference|Instance API Reference]]
+* [[Lua API changes|Recent Changes]]

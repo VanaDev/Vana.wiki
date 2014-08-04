@@ -1,0 +1,9 @@
+=== timer ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#time in seconds></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-3|3]]
+
+'''Notes''': Displays a timer at the top of the screens of players on the map.

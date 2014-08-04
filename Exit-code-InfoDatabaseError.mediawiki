@@ -1,0 +1,8 @@
+'''InfoDatabaseError''' occurs under two different circumstances.
+
+* When the character database is completely unreachable, as in the SQL server is not available
+* When the character database is reachable, but needs an update and the server cannot perform the update. This would only occur if:
+** You've updated the source
+** There are schema updates
+** You have not run the LoginServer since the update
+** You are currently trying to launch a ChannelServer or WorldServer

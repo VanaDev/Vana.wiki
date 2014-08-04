@@ -1,0 +1,9 @@
+=== online ===
+
+'''Category''': [[GM-command-reference#information|Information]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>N/A</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Allows you to see up to 100 players that are currently playing on the current channel.

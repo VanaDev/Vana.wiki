@@ -1,0 +1,13 @@
+=== chardb ===
+'''Required''': Yes
+
+'''Type''': [[Lua database object|database object]]
+
+'''Notes''': Describes the full location where the server will find the character database.
+
+=== datadb ===
+'''Required''': Yes
+
+'''Type''': [[Lua database object|database object]]
+
+'''Notes''': Describes the full location where the server will find the MCDB database.

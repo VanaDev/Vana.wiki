@@ -1,0 +1,9 @@
+=== dimensions ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>[{$</nowiki>[[gm command map string|map string]]<nowiki> | #map ID}]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Displays the left top and right bottom dimensions of the map.

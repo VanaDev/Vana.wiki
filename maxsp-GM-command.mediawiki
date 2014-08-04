@@ -1,0 +1,9 @@
+=== maxsp ===
+
+'''Category''': [[GM-command-reference#player-modification|Player Modification]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#skill ID> [#skill points]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Sets the max SP of the specified skill to the specified level. If the skill point level is unspecified, a default of 1 is used.

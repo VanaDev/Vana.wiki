@@ -1,0 +1,18 @@
+=== Ban Reasons ===
+* 1 - Hacking
+* 2 - Macro usage
+* 3 - Promotion or advertising
+* 4 - Harassment
+* 5 - Profanity
+* 6 - Scamming
+* 7 - Misconduct
+* 8 - Illegal cash transaction
+* 9 - Illegal charging/funding
+* 10 - Temporary request
+* 11 - Impersonating GM
+* 12 - Illegal programs or violating game policy
+* 13 - Profanity, scamming, or illegal trading via megaphones
+
+These correspond to client packet identifiers and are not defined by Vana. Customization is possible but is unlikely to work in an expected way.
+
+Any other number produces no additional message.

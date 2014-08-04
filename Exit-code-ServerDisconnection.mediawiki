@@ -1,0 +1,1 @@
+'''ServerDisconnection''' occurs when a ChannelServer is disconnected from the WorldServer or a WorldServer is disconnected from the LoginServer. Currently, this causes the applications to stop processing.

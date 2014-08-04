@@ -1,0 +1,9 @@
+=== item ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#item ID> [#amount]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Spawns the specified amount of the specified item. If amount is not specified, the quantity defaults to 1. The item stat variance will be Gachapon variance.

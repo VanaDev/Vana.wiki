@@ -1,0 +1,9 @@
+=== mesos ===
+
+'''Category''': [[GM-command-reference#player-modification|Player Modification]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#mesos></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Sets your mesos to the specified amount.

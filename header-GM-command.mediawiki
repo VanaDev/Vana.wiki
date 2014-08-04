@@ -1,0 +1,9 @@
+=== header ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>[$message]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-3|3]]
+
+'''Notes''': Changes the scrolling message that appears at the top of players' screens. This is a per-world function so if you want to change all worlds, you must send GMs to each one and perform this command. Omitting the message argument will stop the header from displaying.

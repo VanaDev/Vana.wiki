@@ -1,0 +1,1 @@
+'''ProgramException''' occurs when any unhandled exception bubbles up to the main function. The information related will be found in std::cerr.

@@ -1,0 +1,6 @@
+=== answer_accept ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': number
+
+'''Notes''': A constant value that represents the accept response of the [[askAcceptDecline Lua export]].

@@ -1,0 +1,9 @@
+=== zakum ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>N/A</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Spawns Zakum at your current position on the current map.

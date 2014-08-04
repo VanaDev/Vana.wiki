@@ -1,0 +1,9 @@
+=== questdata ===
+
+'''Category''': [[GM-command-reference#information|Information]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#quest ID> <$data></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Sets the quest data for the specified quest to the specified data. This is useful primarily for scripted quests.

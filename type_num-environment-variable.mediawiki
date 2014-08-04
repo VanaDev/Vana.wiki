@@ -1,0 +1,6 @@
+=== type_num ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': number
+
+'''Notes''': A constant value that indicates to the C++ side what the desired return type of a variables-type export such as [[getPlayerVariable Lua export]] is.

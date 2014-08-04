@@ -1,0 +1,9 @@
+=== lag ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><$player name></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Allows you to view the lag of the specified player. This may aid in determining whether or not a user is hacking or just lagging.

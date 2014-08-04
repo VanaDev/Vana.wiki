@@ -1,0 +1,1 @@
+'''QueryError''' should typically only occur during development. It occurs when there is a problem in one of the query files that's used for automatic updating. The related error can be found in std::cerr.

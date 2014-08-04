@@ -1,0 +1,4 @@
+== LazurBeemz Library Pack ==
+All of the code and instructions related to building this can be found at [https://github.com/LazyBui/LazurBeemz].
+
+Maintenance should theoretically be done about once every 4 months or so. The other times to do new library packs are upon release of a new version of Visual Studio or when dependencies are added or removed from Vana.

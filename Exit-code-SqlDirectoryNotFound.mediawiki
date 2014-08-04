@@ -1,0 +1,1 @@
+'''SqlDirectoryNotFound''' occurs when the ''/sql/'' is missing from the root directory.

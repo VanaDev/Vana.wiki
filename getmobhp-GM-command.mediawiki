@@ -1,0 +1,9 @@
+=== getmobhp ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#map mob ID></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Gets the HP of a specific mob based on the map mob ID. Map mob IDs may be obtained from the [[listmobs GM command]].

@@ -1,0 +1,9 @@
+=== ban ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><$character name> [#</nowiki>[[GM command ban reason|ban reason]]<nowiki>]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-3|3]]
+
+'''Notes''': Permanently bans the account of the specified player. This prevents them from logging in entirely. If they are logged in, they will be disconnected.

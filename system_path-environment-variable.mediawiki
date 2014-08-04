@@ -1,0 +1,6 @@
+=== system_path ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': string
+
+'''Notes''': Contains the directory of the executing script. For example, if the full URI is ''/scripts/npc/levelUP.lua'', the system_path value will be ''/scripts/npc/''.

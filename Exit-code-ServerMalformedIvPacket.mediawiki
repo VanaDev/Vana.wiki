@@ -1,0 +1,1 @@
+'''ServerMalformedIvPacket''' occurs during the handshake between servers. It means that the server being connected to is sending you an incorrectly formed packet for some reason. This should not be encountered during normal usage.

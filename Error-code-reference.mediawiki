@@ -1,0 +1,19 @@
+Error codes occur when an application exits with a status other than 0. These can help diagnose problems. Since you don't see the symbolic constant from the exit (all you see is an integer), there are some comments for easy searching in the source. So you can search exit(4) for example and it'll take you directly to the spot where the symbolic constants are defined.
+
+Often std::cerr will be populated by additional information related to the error code.
+
+=== Error Codes ===
+* [[Exit code ConfigError|1 - 0x01 - ConfigError]]
+* [[Exit code ConfigFileMissing|2 - 0x02 - ConfigFileMissing]]
+* [[Exit code McdbError|3 - 0x03 - McdbError]]
+* [[Exit code McdbIncompatible|4 - 0x04 - McdbIncompatible]]
+* [[Exit code McdbLocaleIncompatible|5 - 0x05 - McdbLocaleIncompatible]]
+* [[Exit code InfoDatabaseError|6 - 0x06 - InfoDatabaseError]]
+* [[Exit code SqlDirectoryNotFound|7 - 0x07 - SqlDirectoryNotFound]]
+* [[Exit code ServerVersionMismatch|8 - 0x08 - ServerVersionMismatch]]
+* [[Exit code ServerMalformedIvPacket|9 - 0x09 - ServerMalformedIvPacket]]
+* [[Exit code ServerConnectionError|10 - 0x0A - ServerConnectionError]]
+* [[Exit code ServerDisconnection|11 - 0x0B - ServerDisconnection]]
+* [[Exit code ProgramException|12 - 0x0C - ProgramException]]
+* [[Exit code QueryError|13 - 0x0D - QueryError]]
+* [[Exit code ForcedByGm|14 - 0x0E - ForcedByGm]]

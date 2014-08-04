@@ -1,0 +1,9 @@
+=== questkills ===
+
+'''Category''': [[GM-command-reference#information|Information]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#mob ID> <#count></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Mocks killing a specified number of the specified mob. Very useful for Time Temple quests.

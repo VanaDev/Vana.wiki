@@ -1,0 +1,9 @@
+=== kick ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><$player name></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-2|2]]
+
+'''Notes''': Forcibly disconnects the specified player. Cannot be used on GMs of higher GM level.

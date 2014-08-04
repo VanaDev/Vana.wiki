@@ -1,0 +1,6 @@
+=== portal_disabled ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': boolean
+
+'''Notes''': A constant value that indicates to the C++ side that a portal's state should be disabled.

@@ -1,0 +1,28 @@
+=== warp ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><${map | player | self | current | channel}> <${map | player | self | current}> <{$</nowiki>[[gm command map string|map string]]<nowiki> | #map ID | $player name}> [{$</nowiki>[[gm command map string|map string]]<nowiki> | #map ID | $player name}] [$portal]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-2|2]]
+
+'''Notes''': Warps the source argument to the destination argument. Here are some examples:
+----
+ !warp player player Bill James
+Warps player Bill to player James
+----
+ !warp map map gm 4th
+Warps all players on the GM map to the 4th job map
+----
+ !warp self player James
+Warps the user to player James
+----
+ !warp self map henesys west00
+Warps the user to Henesys at portal west00
+----
+ !warp current player James
+Warps all players on the user's map to player James
+----
+ !warp channel map henesys
+Warps all players on the channel to Henesys
+----

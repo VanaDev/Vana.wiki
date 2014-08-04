@@ -1,0 +1,6 @@
+=== env_is_test_server ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': boolean
+
+'''Notes''': A constant value that contains the test server property of the executing server.

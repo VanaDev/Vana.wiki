@@ -1,0 +1,6 @@
+=== instance_timer ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': string
+
+'''Notes''': A constant value that contains the name of the instance timer. This will cause a script error if a typo is made while the string itself would silently fail.

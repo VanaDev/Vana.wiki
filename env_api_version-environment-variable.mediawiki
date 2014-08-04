@@ -1,0 +1,6 @@
+=== env_api_version ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': string
+
+'''Notes''': A constant value that contains the [[Lua API reference versioning|Lua API version]] property of the executing server.

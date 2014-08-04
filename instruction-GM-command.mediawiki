@@ -1,0 +1,9 @@
+=== instruction ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><$bubble text></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-3|3]]
+
+'''Notes''': Displays a blue instruction bubble with the specified text. This is only visible to the user. Could be used to add flavor to screenshots.

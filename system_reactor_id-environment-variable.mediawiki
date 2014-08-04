@@ -1,0 +1,6 @@
+=== system_reactor_id ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': number
+
+'''Notes''': The identifier of a reactor that triggered a script.

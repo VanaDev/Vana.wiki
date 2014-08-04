@@ -1,0 +1,9 @@
+=== killall ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>N/A</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-2|2]]
+
+'''Notes''': Kills all mobs on the current map. They will die immediately and distribute EXP and drops accordingly.

@@ -1,0 +1,9 @@
+=== worldmessage ===
+
+'''Category''': [[GM-command-reference#messaging|Messaging]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><${notice | box | red | blue}> <$message></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-2|2]]
+
+'''Notes''': Displays a message to every channel on the current world in the specified style.

@@ -1,0 +1,6 @@
+=== system_environment_id ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': number
+
+'''Notes''': Contains an arbitrary number assigned to the script by the system in order to access the ''LuaEnvironment'' class. This class allows typesafe stack management to occur in Lua exports.

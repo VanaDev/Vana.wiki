@@ -1,0 +1,18 @@
+== Windows Setup Guide ==
+# ''Get source code''<br/>Simply clone the [[Git repository|https://github.com/LazyBui/Vana]] to a local folder on your machine.
+# ''Download and install Visual Studio 2013''<br/>The Express for Windows Desktop product is free and Vana compiles perfectly fine with it. Vana will also build fine on paid editions. You can obtain the free edition [[web installer|http://go.microsoft.com/?linkid=9832280]] or the [[DVD ISO|http://go.microsoft.com/?linkid=9832270]].
+# ''[[Download and install MySQL 5.5.38 for Win32 (x86/32-bit)|https://dev.mysql.com/downloads/file.php?id=452279]]''
+#* [[Installing MySQL|Detailed installation instructions]] - '''these are important. Do not skip them.'''
+#* ''Optionally download a query browser''<br/>Examples are [[MySQL Workbench|https://dev.mysql.com/downloads/workbench/]] and [[SQLyog Community Edition|https://code.google.com/p/sqlyog/wiki/Downloads]].<br/>These make it significantly easier to do SQL maintenance and visually interact with tables.
+# ''[[Download and install LazurBeemz library pack|http://bui.magatia.net/LazurBeemz_6.0.exe]]''
+# ''Restart Visual Studio at this point if you already had it open''
+# ''[[Download and run the queries from MCDB 4.3 for .75|https://mega.co.nz/#!ywZkzYgJ!fEHKa13t_Yo202DCI3JaAEuGbbIUaUD7CQW5nUA1OL4]]''
+# ''Create your Vana database via query or query browser''
+# ''Configure [[database.lua|/conf/database.lua]] appropriately to connect to your MySQL database''<br/>There is a '''database.lua.sample''' file provided to show the format it uses. The information must be filled out appropriately and the file must be saved as '''database.lua'''.
+# ''Do '''NOT''' execute the queries in the '''/sql/''' folder''<br/>Vana will do this on its own.
+# ''Build the Vana solution provided with Visual Studio 2013''
+# ''The order to run the applications is LoginServer -> WorldServer(s) -> ChannelServer(s)''
+
+You should now be finished with the initial setup!
+
+In order to connect, you will also have to give yourself an account in the database. In order to allow others to connect, you will have to configure [[connection_properties.lua|/conf/connection_properties.lua]]. The [[connection_properties.lua#external_ip|external_ip variable]] will need the appropriate information to expose your server to the world. You may also wish to [[Configuration|learn more about configuration]].

@@ -1,0 +1,9 @@
+=== cc ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki><#channel></nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Allows a GM to change channels on any map, even ones that a client rejects.

@@ -1,0 +1,79 @@
+=== Unimplemented Features ===
+An asterisk (*) indicates that the feature has some issue rather than being not implemented at all. Keep in mind that this list currently applies to .75 and there are most certainly features in newer versions that are missing as well.
+
+* Support for localization
+* Support for multiple versions
+* NPCs
+** Beauty NPCs
+** Item synthesizer NPCs
+** Pet NPCs
+* Party Quests
+** Kerning PQ
+** Ludi PQ
+** Ludi Maze PQ
+** Orbis PQ
+** Pirate PQ
+** Magatia PQ
+** Henesys PQ
+** El Nath PQ
+** Guild PQ
+** Horntail PQ
+** Zakum PQ
+** Ellin Forest PQ
+** Crimsonwood Keep PQ
+** Amoria PQ
+* Head-to-head battles
+** Ariant Colosseum
+** Monster Carnival
+** Monster Carnival 2
+* Cooperative battles
+** Mu Lung Dojo
+* Event minidungeons
+* Protection items
+* Party search
+* Map damage
+* Spawning algorithm*
+* Map segmentation (e.g. player has a display radius where drops and such outside of it won't be sent)
+* Skill-related
+** Mount capturing
+** Kenta's pet speed quest
+** Puppet*
+** Battleship*
+** Proper 3rd party critical display
+** Proper damage calculation
+** Attack speed calculation
+** Blessing of the Fairy*
+** Maker
+* Item buffs for some types of monster cards (e.g. resistances and status ailment defenses)*
+* Countless quests
+* Item gather/sort
+* Minigames
+** Omok
+** Match Cards
+* Player trade shops
+* Automatic trade shops
+* Chat invites
+* Antihack system
+* Guilds
+* Alliances
+* Pink Bean
+* Item EXP/leveling (timeless/reverse)
+* Website addon
+* Proper drop-wall interaction*
+* Everlasting drops
+* GM events
+** Ola Ola
+** OX Quiz
+** Snowball
+** Physical Fitness Test
+** Coconut Harvest
+** Treasure Hunt
+* Rings
+* Party search
+* Duey
+* Marriage
+* Additional server(s)
+** Cash Shop?
+** MTS?
+** SQL?
+* Inter-server IPv6 support

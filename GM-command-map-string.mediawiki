@@ -1,0 +1,193 @@
+=== Area Boss ===
+* anego
+* bluemushmom
+* dodo
+* griffey
+* jrbalrog
+* lilynouch
+* lyka
+* manon
+* mt09
+* mushmom
+* rombot
+* tengu
+* zombiemushmom
+
+=== Boss ===
+* bean
+* grandpa
+* horntail
+* pap
+* pianus
+* zakum
+
+=== Job-Related ===
+* 3rd
+* 4th
+* athena
+* danceswithbalrog
+* darklord
+* grendel
+* kyrin
+* stone
+
+=== Landmasses ===
+* ereve
+* rien
+* temple
+
+=== Ludus Lake ===
+* altaire
+* aqua
+* kft
+* ludi
+* omega
+
+=== Maple Island ===
+* amherst
+* southperry
+
+=== Masteria ===
+* amoria
+* crimsonwood
+* nlc
+
+=== Misc Boss ===
+* beansignup
+* caveoflife
+* caveoflifedoor
+* horntailsignup
+* papdoor
+* zakumdoor
+* zakumsignup
+
+=== Misc Ludus Lake ===
+* clocktower
+* duals
+* forestkft
+* gobies
+* grims
+* hauntedkft
+* kulan5
+* mdt
+* ridgekft
+* sharks
+* squids
+* vikings
+
+=== Misc Masteria ===
+* forgottenpath
+* gorge
+* gryphons
+* lowerascent
+* mansion
+* spiders
+
+=== Misc Ossyria ===
+* bluewyverns
+* canyon
+* caveoftrial
+* darkwyverns
+* dragonforest
+* foggyforest
+* garden
+* guildhq
+* lycans
+* mine
+* newties
+* pirateden
+* redwyverns
+* sharpcliff
+* skeles
+* skystairway
+* skystairway2
+* strollpath
+* strollpath2
+* werewolves
+* wildbear
+
+=== Misc Victoria ===
+* anttunnel
+* boars1
+* boars2
+* burnzone2
+* crokos
+* dangervalley
+* drakearea
+* drakehunting
+* drakemeal
+* dungeon
+* fog
+* gamezone
+* golemtemple
+* hhg
+* hotsand
+* lorangx3
+* pigbeach
+* sanc2
+* sd3
+* slimetree
+* subway
+* wildkargo
+
+=== Misc World Tour ===
+* armory
+* ghost6
+* path3
+
+=== NPC ===
+* carta
+* huckle
+* hughes
+* kenta
+* spiruna
+* vega
+
+=== Ossyria ===
+* ariant
+* herbtown
+* leafre
+* magatia
+* mulung
+* nath
+* orbis
+
+=== PQ ===
+* alishar
+* amoriapq
+* dunes
+* ergoth
+* guildpq
+* kingslime
+* lordpirate
+* ludipq
+* orbispq
+* papapixie
+* piratepq
+
+=== Special ===
+* back
+* fm
+* gm
+* happyville
+* here
+* return
+* town
+
+=== Victoria ===
+* ellinia
+* florina
+* henesys
+* kerning
+* lith
+* perion
+* port
+* sleepywood
+
+=== World Tour ===
+* kampung
+* malaysia
+* quay
+* showa
+* shrine
+* singapore

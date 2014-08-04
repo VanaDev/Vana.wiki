@@ -1,0 +1,9 @@
+=== help ===
+
+'''Category''': [[GM-command-reference#information|Information]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>[$command]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-0|0]]
+
+'''Notes''': Displays the list of all available commands for the user's GM level if not provided with an argument. If provided with an argument, it will display information about the specified command.

@@ -1,0 +1,6 @@
+== Contribution ==
+Ideally, any contributions made to Vana will follow [[Code style guidelines|code style guidelines]].
+
+It is also requested that changes that have a documentation component to them include the documentation.
+
+In the case where dependencies are modified, it is required to modify and contribute commits to [https://github.com/LazyBui/LazurBeemz], as well as updating the CMake lists in the Vana repository.

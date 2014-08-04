@@ -1,0 +1,6 @@
+=== env_subversion ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': string
+
+'''Notes''': A constant value that contains the game login subversion of the executing server.

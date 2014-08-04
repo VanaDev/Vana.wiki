@@ -1,0 +1,9 @@
+=== music ===
+
+'''Category''': [[GM-command-reference#map-related|Map-Related]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>[$music name]</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Sets the music for a given map. Using "default" as an argument (without quotes) will reset the map to default music. Using no music name at all will display the current music.

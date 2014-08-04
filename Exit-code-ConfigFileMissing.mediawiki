@@ -1,0 +1,1 @@
+'''ConfigFileMissing''' occurs when an entire required configuration file is missing. The specific file missing can be found in std::cerr.

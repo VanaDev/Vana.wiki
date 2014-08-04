@@ -1,0 +1,65 @@
+=== Website ===
+There is currently no up to date software to run a Vana-compatible website.
+
+=== Creating Accounts ===
+Currently, accounts must be created directly in the database. Once this is done, Vana will take care of anything else.
+
+=== DB Maintenance ===
+Vana has a built-in system that automatically detects when DB schema changes occur and the programmer adding or changing the functionality is responsible for any migration queries needed. This means that you can upgrade the source code with confidence because it's all automatic.
+
+=== Application Architecture ===
+Vana allows a great deal of flexibility in terms of where you deploy your code. It's designed so that if you would like, you can have 3 physical servers running 3 channels, 5 channels, 7 channels, or any number of them. You can run the LoginServer and WorldServer(s) on the same machine if you would like. You may have them on separate machines if you would like.
+
+This distributed architecture allows you to scale in the way that you see fit. However, this does come at the cost of some complexity. It means that if you just want a simple server, you have to run at least 3 applications on your machine instead of having just one. This design differs from many emulators that emphasize creating a simple single application.
+
+=== Performance ===
+As a preface to discussing performance, it should be clear that any discussion of performance is inherently complicated in modern software and on modern hardware.
+
+I did some tests on my machine (Windows 7, Core i5 2500K) and these are the numbers I came up with. The Vana was essentially baseline, only a few accounts and a few characters.
+
+==== Startup ====
+All of the data (except map data) that the various servers use is loaded up-front.
+
+===== Debug =====
+LoginServer started in 5.27 seconds.
+
+WorldServer started in 4.01 seconds.
+
+ChannelServer started in 14.5 seconds.
+
+===== Release =====
+LoginServer started in 4.2 seconds.
+
+WorldServer started in 4.02 seconds.
+
+ChannelServer started in 7.66 seconds.
+
+==== Memory ====
+
+===== Debug =====
+The full working set for LoginServer was 10,392K. Task Manager reported 3,436K.
+
+The full working set for WorldServer was 8,624K. Task Manager reported 2,088K.
+
+The full working set for ChannelServer was 25,928K. Task Manager reported 16,796K.
+
+I loaded all maps in .75 into the ChannelServer.
+
+The full working set after this was 118,816K. Task Manager reported 108,740K.
+
+===== Release =====
+The full working set for LoginServer was 8,212K. Task Manager reported 2,656K.
+
+The full working set for WorldServer was 6,724K. Task Manager reported 1,992K.
+
+The full working set for ChannelServer was 15,100K. Task Manager reported 9,816K.
+
+I loaded all maps in .75 into the ChannelServer.
+
+The full working set after this was 61,120K. Task Manager reported 55,560K.
+
+==== CPU ====
+Debug mode can be quite slow, especially when querying SQL. It is recommended to use Release mode. I have not yet found a way to effectively profile Release mode. Loading up every single map in .75 in Debug mode maxed out one core of my processor and caused some latency in responding to requests. Release mode was using a fairly consistent 0% of CPU.
+
+==== Network ====
+Network performance is going to be generally pretty consistent with other emulators because they must emulate the same underlying protocol. However, Vana does have a unique inter-server communication mechanism. This increases memory usage relative to doing simple broadcasts between channels all the time, but saves a great deal on bandwidth. Since networking tends to be the bottleneck and memory consumption is very lean, we feel that this is a good tradeoff.

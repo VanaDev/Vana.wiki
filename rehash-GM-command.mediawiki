@@ -1,0 +1,9 @@
+=== rehash ===
+
+'''Category''': [[GM-command-reference#management|Management]]
+
+'''[[GM command syntax|Syntax]]''': <nowiki>N/A</nowiki>
+
+'''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
+
+'''Notes''': Rehashes (reloads) all world configurations and cascades the new configuration values down to all channels.

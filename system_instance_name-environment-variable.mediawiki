@@ -1,0 +1,8 @@
+=== system_instance_name ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': string
+
+'''Notes''': If there is an instance associated with a script, this will contain the name of the instance. An instance will be associated with a script in the cases where a player triggers a script and the player is associated to an instance or if the script is an instance script.
+
+This value should '''NOT''' be modified directly. If a change is desired, use the [[setInstance Lua export]] and the [[revertInstance Lua export]] instead.

@@ -1,0 +1,1 @@
+'''McdbIncompatible''' occurs when the MCDB database is a different version from the version the source code is expecting. For example, if Vana is set up to use MCDB 4.3 and you have MCDB 4.0, this error will occur.
