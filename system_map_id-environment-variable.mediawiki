@@ -3,4 +3,4 @@
 
 '''Type''': number
 
-'''Notes''': The map identifier of a reactor script.
+'''Notes''': The map identifier of a reactor or portal script.
