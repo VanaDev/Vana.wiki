@@ -1,0 +1,10 @@
+Position strings take the format:
+ {x position, y position}
+
+The x and y numbers must be between -32768 and 32767 inclusive. The numbers must not have digit separators.
+
+Examples:
+ !map henesys {500, 0}
+ !map ludi {2500, -1300}
+
+You can view your current position on any map by using the [[pos GM command]].
