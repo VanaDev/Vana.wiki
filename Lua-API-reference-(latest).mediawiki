@@ -292,8 +292,11 @@
 * [[isDst Lua export|isDst]]
 
 == Portal Scripts ==
+=== Environment Variables ===
+* [[system_portal_name environment variable|system_portal_name]]
+* [[system_map_id environment variable|system_map_id]]
+
 === Portal Exports ===
-* [[getPortalName Lua export|getPortalName]]
 * [[instantWarp Lua export|instantWarp]]
 * [[playPortalSe Lua export|playPortalSe]]
 * [[portalFailed Lua export|portalFailed]]
