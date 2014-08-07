@@ -1,0 +1,6 @@
+=== system_portal_name ===
+'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+
+'''Type''': string
+
+'''Notes''': The string identifier of portal that triggered a script.
