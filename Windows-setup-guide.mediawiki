@@ -3,6 +3,7 @@
 # ''Download and install Visual Studio 2013''<br/>The Express for Windows Desktop product is free and Vana compiles perfectly fine with it.<br/>Vana will also build fine on paid editions.<br/>You can obtain the free edition [[web installer|http://go.microsoft.com/?linkid=9832280]] or the [[DVD ISO|http://go.microsoft.com/?linkid=9832270]].
 # ''[[Download and install MariaDB 10.0.12 for Win32 (x86/32-bit)|https://downloads.mariadb.org/mariadb/10.0.12/]]''
 #* ''Optionally download a query browser''<br/>MariaDB comes with one, but you may prefer a more straightforward UI.<br/>Examples of query browsers are [[MySQL Workbench|https://dev.mysql.com/downloads/workbench/]] and [[SQLyog Community Edition|https://code.google.com/p/sqlyog/wiki/Downloads]].<br/>These make it significantly easier to do SQL maintenance and visually interact with tables.
+#* ''Why MariaDB?''<br/>[[Several reasons|https://mariadb.com/kb/en/mariadb/about-mariadb/]], including [[Server-operator-handbook#Startup|performance]].
 # ''[[Download and install LazurBeemz library pack|http://bui.magatia.net/LazurBeemz_6.0.exe]]''
 # ''Restart Visual Studio at this point if you already had it open''
 # ''[[Download and run the queries from MCDB 4.3 for .75|https://mega.co.nz/#!ywZkzYgJ!fEHKa13t_Yo202DCI3JaAEuGbbIUaUD7CQW5nUA1OL4]]''
