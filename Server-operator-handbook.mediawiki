@@ -21,42 +21,37 @@ I did some tests on my machine (Windows 7, Core i5 2500K) and these are the numb
 All of the data (except map data) that the various servers use is loaded up-front.
 
 ===== Debug =====
-LoginServer started in 5.27 seconds.
-
-WorldServer started in 4.01 seconds.
-
-ChannelServer started in 14.5 seconds.
+====== MySQL ======
+ LoginServer started in 5.27 seconds.
+ WorldServer started in 4.01 seconds.
+ ChannelServer started in 21.3 seconds.
+====== MariaDB ======
+ LoginServer started in 1.22 seconds.
+ WorldServer started in 0.021 seconds.
+ ChannelServer started in 13.1 seconds.
 
 ===== Release =====
-LoginServer started in 4.2 seconds.
-
-WorldServer started in 4.02 seconds.
-
-ChannelServer started in 7.66 seconds.
+====== MySQL ======
+ LoginServer started in 4.2 seconds.
+ WorldServer started in 4.02 seconds.
+ ChannelServer started in 8.29 seconds.
+====== MariaDB ======
+ LoginServer started in 0.219 seconds.
+ WorldServer started in 0.017 seconds.
+ ChannelServer started in 2.2 seconds.
 
 ==== Memory ====
-
 ===== Debug =====
-The full working set for LoginServer was 10,392K. Task Manager reported 3,436K.
-
-The full working set for WorldServer was 8,624K. Task Manager reported 2,088K.
-
-The full working set for ChannelServer was 25,928K. Task Manager reported 16,796K.
-
-I loaded all maps in .75 into the ChannelServer.
-
-The full working set after this was 118,816K. Task Manager reported 108,740K.
+ The full working set for LoginServer was 10,392K. Task Manager reported 3,436K.
+ The full working set for WorldServer was 8,624K. Task Manager reported 2,088K.
+ The baseline full working set for ChannelServer was 25,928K. Task Manager reported 16,796K.
+ After loading all maps in .75, the full working set after this was 118,816K. Task Manager reported 108,740K.
 
 ===== Release =====
-The full working set for LoginServer was 8,212K. Task Manager reported 2,656K.
-
-The full working set for WorldServer was 6,724K. Task Manager reported 1,992K.
-
-The full working set for ChannelServer was 15,100K. Task Manager reported 9,816K.
-
-I loaded all maps in .75 into the ChannelServer.
-
-The full working set after this was 61,120K. Task Manager reported 55,560K.
+ The full working set for LoginServer was 8,212K. Task Manager reported 2,656K.
+ The full working set for WorldServer was 6,724K. Task Manager reported 1,992K.
+ The baseline full working set for ChannelServer was 15,100K. Task Manager reported 9,816K.
+ After loading all maps in .75, the full working set after this was 61,120K. Task Manager reported 55,560K.
 
 ==== CPU ====
 Debug mode can be quite slow, especially when querying SQL. It is recommended to use Release mode. I have not yet found a way to effectively profile Release mode. Loading up every single map in .75 in Debug mode maxed out one core of my processor and caused some latency in responding to requests. Release mode was using a fairly consistent 0% of CPU.
