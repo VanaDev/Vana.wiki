@@ -12,6 +12,9 @@ Vana allows a great deal of flexibility in terms of where you deploy your code. 
 
 This distributed architecture allows you to scale in the way that you see fit. However, this does come at the cost of some complexity. It means that if you just want a simple server, you have to run at least 3 applications on your machine instead of having just one. This design differs from many emulators that emphasize creating a simple single application.
 
+== Client Errors ==
+Please keep in mind that client errors for all versions write to the same place. So if you have players that are playing global and alternative servers at the same time, an error on your server may propagate up to the official servers and vice-versa. Your players may want to be aware that this type of activity can get them banned and that they should be very careful if they are mixing the two. Additionally, client errors will send call stacks which reveal the file locations and names.
+
 == Performance ==
 As a preface to discussing performance, it should be clear that any discussion of performance is inherently complicated in modern software and on modern hardware.
 
