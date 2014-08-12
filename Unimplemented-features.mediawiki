@@ -69,7 +69,6 @@ An asterisk (*) indicates that the feature has some issue rather than being not 
 ** Coconut Harvest
 ** Treasure Hunt
 * Rings
-* Party search
 * Duey
 * Marriage
 * Additional server(s)
