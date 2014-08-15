@@ -1,0 +1,12 @@
+=== portalFailed ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#portal-scripts|Portal Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#portal-exports|Portal Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Indicates that a portal has failed to do anything with a player. This is important so portals flagged with "onlyOnce" will still allow the player to try them if they have failed.
