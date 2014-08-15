@@ -1,5 +1,7 @@
 === answer_accept ===
-'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#environment-variables-3|Environment Variables]]
 
 '''Type''': number
 
