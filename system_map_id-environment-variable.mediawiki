@@ -1,5 +1,7 @@
 === system_map_id ===
-'''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
+'''Script Type(s)''': [[Lua-API-reference-(latest)#portal-scripts|Portal Scripts]], [[Lua-API-reference-(latest)#reactor-scripts|Reactor Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#environment-variables-1|Environment Variables]], [[Lua-API-reference-(latest)#environment-variables-2|Environment Variables]]
 
 '''Type''': number
 
