@@ -1,0 +1,12 @@
+=== getBuddySlots ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#buddy-exports|Buddy Exports]]
+
+'''Return(s)''':
+* maximumBuddyCount: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Returns the maximum number of buddies that a player may currently have.
