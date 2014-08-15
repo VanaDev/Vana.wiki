@@ -1,0 +1,12 @@
+=== reset ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#reactor-scripts|Reactor Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#reactor-exports|Reactor Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Returns the reactor's current state to the default.
