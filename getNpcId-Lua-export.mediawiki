@@ -1,0 +1,12 @@
+=== getNpcId ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#miscellaneous-exports-2|Miscellaneous Exports]]
+
+'''Return(s)''':
+* npcId: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Returns the NPC identifier. This is useful because some scripts are referenced by multiple NPCs and have differing logic or dialog depending on which one it is.
