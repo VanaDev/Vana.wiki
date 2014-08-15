@@ -1,0 +1,12 @@
+=== testExport ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#miscellaneous-exports|Miscellaneous Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Does nothing. May be used to prototype other exports more quickly or insert custom condition checking or anything of a similar nature.
