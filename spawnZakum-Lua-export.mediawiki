@@ -1,0 +1,14 @@
+=== spawnZakum ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#reactor-scripts|Reactor Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#mob-exports-1|Mob Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* x position: number
+* y position: number
+* Optional - foothold: number
+
+'''Notes''': Spawns a Zakum unit - arms and unhittable body that turns into a hittable body when the arms are dead.
