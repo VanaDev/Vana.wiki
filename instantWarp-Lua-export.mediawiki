@@ -1,0 +1,12 @@
+=== instantWarp ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#portal-scripts|Portal Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#portal-exports|Portal Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* portal: string
+
+'''Notes''': Instantly warps a player within the same map to a different portal. This is used for things such as Amoria PQ's gender-specific warps or Mu Lung Dojo.
