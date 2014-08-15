@@ -1,4 +1,6 @@
 === instance_timer ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Scripts]]
+
 '''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
 
 '''Type''': string
