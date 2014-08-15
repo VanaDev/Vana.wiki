@@ -1,0 +1,12 @@
+=== setState ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#reactor-scripts|Reactor Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#reactor-exports|Reactor Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* reactorStateId: number
+
+'''Notes''': Sets the reactor's current state to the specified state identifier.
