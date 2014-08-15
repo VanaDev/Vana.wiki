@@ -1,0 +1,12 @@
+=== addBuddySlots ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#buddy-exports|Buddy Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* slotCount: number
+
+'''Notes''': Adds the specified number of buddy list slots to the player. Has a hard limit of 255 buddies. It is unclear how using negative values will work with this export, this is not recommended.
