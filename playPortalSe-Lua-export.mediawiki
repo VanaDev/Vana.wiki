@@ -1,0 +1,12 @@
+=== playPortalSe ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#portal-scripts|Portal Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#portal-exports|Portal Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Plays the portal sound effect.
