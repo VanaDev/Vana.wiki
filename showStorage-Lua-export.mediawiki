@@ -1,0 +1,12 @@
+=== showStorage ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#miscellaneous-exports-2|Miscellaneous Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Shows the player's storage.
