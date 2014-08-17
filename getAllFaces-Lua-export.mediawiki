@@ -1,0 +1,12 @@
+=== getAllFaces ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#beauty-exports|Beauty Exports]]
+
+'''Return(s)''':
+* faceIds: table
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Gets a full list of all available faces for the current player's gender.
