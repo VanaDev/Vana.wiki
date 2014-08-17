@@ -291,7 +291,7 @@
 '''Argument(s)''':
 * choice: string
 * handler: function
-** '''Return(s)''': Any
+** '''Return(s)''': value: any
 ** '''Argument(s)''': Optional - choiceId: number
 
 '''Notes''': Synthesizes a choice handler into a format understood by selectChoice.
