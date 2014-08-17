@@ -1,0 +1,11 @@
+== npcHelper.lua ==
+'''Category''': [[Lua-API-reference-(latest)#utility-lua-based-scripts|Utility Lua-Based Scripts]]
+
+=== printElement ===
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* element: any
+
+'''Notes''': Prints any element to the screen in full where it's possible to print out values. Otherwise, it will simply print addresses.
