@@ -1,0 +1,12 @@
+=== getRandomFace ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#beauty-exports|Beauty Exports]]
+
+'''Return(s)''':
+* faceId: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Returns a random face from the full list of faces for the current player's gender.
