@@ -1,0 +1,12 @@
+=== isValidHair ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#beauty-exports|Beauty Exports]]
+
+'''Return(s)''':
+* isValid: boolean
+
+'''Argument(s)''':
+* hairId: number
+
+'''Notes''': Returns true if the specified hair is valid or not (based on the current player's gender). Useful primarily when building hair colors that may or may not exist.
