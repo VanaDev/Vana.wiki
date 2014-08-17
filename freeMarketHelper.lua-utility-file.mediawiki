@@ -1,0 +1,5 @@
+== freeMarketHelper.lua ==
+'''Category''': [[Lua-API-reference-(latest)#utility-lua-based-scripts|Utility Lua-Based Scripts]]
+
+'''Notes''': No API for this one. This is 100% of the implementation for a Free Market portal, all it has to do is be executed. e.g.
+ dofile("scripts/utils/freeMarketHelper.lua");
