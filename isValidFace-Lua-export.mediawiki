@@ -9,4 +9,4 @@
 '''Argument(s)''':
 * faceId: number
 
-'''Notes''': Returns true if the specified face is valid or not. Useful primarily when building face colors that may or may not exist.
+'''Notes''': Returns true if the specified face is valid or not (based on the current player's gender). Useful primarily when building face colors that may or may not exist.
