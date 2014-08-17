@@ -1,4 +1,4 @@
-== npcHelper.lua ==
+== debugHelper.lua ==
 '''Category''': [[Lua-API-reference-(latest)#utility-lua-based-scripts|Utility Lua-Based Scripts]]
 
 === printElement ===
