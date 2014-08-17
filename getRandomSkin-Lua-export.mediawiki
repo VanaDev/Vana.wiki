@@ -1,0 +1,12 @@
+=== getRandomSkin ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#beauty-exports|Beauty Exports]]
+
+'''Return(s)''':
+* skinId: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Returns a random skin from the full list of skins.
