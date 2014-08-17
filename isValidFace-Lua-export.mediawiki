@@ -1,0 +1,12 @@
+=== isValidFace ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#beauty-exports|Beauty Exports]]
+
+'''Return(s)''':
+* isValid: boolean
+
+'''Argument(s)''':
+* faceId: number
+
+'''Notes''': Returns true if the specified face is valid or not. Useful primarily when building face colors that may or may not exist.
