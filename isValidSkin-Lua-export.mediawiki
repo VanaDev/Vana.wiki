@@ -1,0 +1,12 @@
+=== isValidSkin ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#beauty-exports|Beauty Exports]]
+
+'''Return(s)''':
+* isValid: boolean
+
+'''Argument(s)''':
+* skinId: number
+
+'''Notes''': Returns true if the specified skin is valid or not.
