@@ -46,7 +46,7 @@
 * If there are 100 items all of 2 chance, each item has a 1% chance.
 * If there are 100 items all of .5 chance, each item has a 1% chance.
 * If there are 50 items all of 1 chance, each item has a 2% chance.
-* If there are 100 items, 50 of them of .5 chance, 50 of them of 2 chance, the entire group of .5 chance items will be selected approximately 25% of the time while the remaining 50 would be selected approximately 75% of the time.
+* If there are 100 items, 50 of them of .5 chance, 50 of them of 2 chance, the entire group of .5 chance items will be selected approximately 25% of the time while the remaining 50 would be selected approximately 75% of the time. So this means that each item from the .5 chance group has a .5% chance of being selected and each item from the 2 chance group has a 1.5% chance of being selected.
 * If there are 10 items and each one has a weight incremented by 1 (so 1, 2, 3, ..., 10), the item in the 10th position will be selected 10 times more than the item in the first position. The item in the second position will be selected twice as much as the item in the first, but only 1/5 the frequency of the 10th item.
 
 These factors allow you to insert an item with any chance you'd like without affecting the others' frequencies beyond how frequently your item is selected. So if you have 5 items and you'd like to add an item that gets selected half as much as any of the others, you would pick roughly 0.5 as your chance, assuming that they're all 1.
