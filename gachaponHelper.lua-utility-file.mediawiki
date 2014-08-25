@@ -27,7 +27,7 @@
 
 '''Argument(s)''':
 * args: table
-** args["gachItem"]: number
+** Optional - args["gachItem"]: number
 ** args["items"]: table
 *** items["id"]: number
 *** items["weight"]: number
