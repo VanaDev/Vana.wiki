@@ -51,6 +51,8 @@
 
 These factors allow you to insert an item with any chance you'd like without affecting the others' frequencies beyond how frequently your item is selected. So if you have 5 items and you'd like to add an item that gets selected half as much as any of the others, you would pick roughly 0.5 as your chance, assuming that they're all 1.
 
+Phrased differently, an item WILL be picked - there's a 100% chance of getting an item. The items essentially fight over what the chance of being selected is, so it's based on the number of items and what all the different weights are.
+
 The number used as the baseline in the global items is 1. This is supposed to represent an average chance to be selected, but the probabilities of all of the others probably distort the number.
 
 This also means that you can apply a multiplier to all the items and either emphasize them or obscure them as desired. This is what globalItemWeightModifier is in the case where a number is provided. All of the global item weights have the multiplier applied.
