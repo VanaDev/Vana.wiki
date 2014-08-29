@@ -1,0 +1,13 @@
+=== askAcceptDeclineNoExit ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#npc-exports-1|NPC Exports]]
+
+'''Return(s)''':
+* answer: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Sends an accept/decline dialog (typically used in quest scripts) to the player. Prevents them from clicking the exit button they could click normally. Returns [[answer_accept environment variable|answer_accept]] or [[answer_decline environment variable|answer_decline]] when they click accept or decline, respectively.
+
