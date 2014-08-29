@@ -1,0 +1,12 @@
+=== sendBackOk ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#npc-exports-1|NPC Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Sends a text dialog with a back button and an OK button.
