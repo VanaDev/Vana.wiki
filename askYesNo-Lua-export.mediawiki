@@ -1,0 +1,13 @@
+=== askYesNo ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#npc-exports-1|NPC Exports]]
+
+'''Return(s)''':
+* answer: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Sends a yes/no dialog to the player. Returns [[answer_yes environment variable|answer_yes]] or [[answer_no environment variable|answer_no]] when they click yes or no, respectively.
+
