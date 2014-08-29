@@ -1,0 +1,12 @@
+=== getChannel ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#channel-exports|Channel Exports]]
+
+'''Return(s)''':
+* channelId: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Returns the current channel identifier.
