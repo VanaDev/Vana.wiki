@@ -1,0 +1,16 @@
+=== askQuiz ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#npc-exports-1|NPC Exports]]
+
+'''Return(s)''':
+* value: text
+
+'''Argument(s)''':
+* quizType: number
+* objectId: number
+* correct: number
+* questions: number
+* time: number
+
+'''Notes''': Sends a quiz prompt dialog to the player. Returns the value they input. Quiz type can be [[quiz_npc environment variable|quiz_npc]], [[quiz_mob environment variable|quiz_mob]], or [[quiz_item environment variable|quiz_item]].
