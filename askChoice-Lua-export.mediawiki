@@ -1,0 +1,14 @@
+=== askChoice ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#npc-exports-1|NPC Exports]]
+
+'''Return(s)''':
+* choiceId: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Sends a choice prompt dialog to the player. Returns the selection they pick. It is recommended to use the selectChoice function in order to extract the appropriate choice, e.g.
+ choice = askChoice();
+ selectChoice(choices, choice);
