@@ -1,0 +1,12 @@
+=== getWorld ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#channel-exports|Channel Exports]]
+
+'''Return(s)''':
+* worldId: number
+
+'''Argument(s)''':
+* N/A
+
+'''Notes''': Returns the current world identifier.
