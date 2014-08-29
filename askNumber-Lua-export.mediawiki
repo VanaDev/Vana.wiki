@@ -1,0 +1,14 @@
+=== askNumber ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#npc-scripts|NPC Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#npc-exports-1|NPC Exports]]
+
+'''Return(s)''':
+* value: number
+
+'''Argument(s)''':
+* defaultValue: number
+* min: number
+* max: number
+
+'''Notes''': Sends a number prompt dialog to the player. Returns the value they input.
