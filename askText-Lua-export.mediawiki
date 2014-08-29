@@ -7,6 +7,8 @@
 * text: string
 
 '''Argument(s)''':
-* N/A
+* Optional - min: number
+* Optional - max: number
+* Optional - defaultText: string
 
-'''Notes''': Sends a text prompt dialog to the player. Returns the text they input.
+'''Notes''': Sends a text prompt dialog to the player. Returns the text they input. Min/max appear to duplicate the functionality of [[askNumber Lua export|askNumber]]. Min and max must both be specified if either of them is to be specified.
