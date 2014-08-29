@@ -9,7 +9,7 @@
 '''Argument(s)''':
 * styles: table of numbers
 
-'''Notes''': Sends a style prompt dialog to the player. Returns the selection they pick. It is recommended to use the selectChoice export in order to extract the appropriate style, e.g.
+'''Notes''': Sends a style prompt dialog to the player. Returns the selection they pick. It is recommended to use the selectChoice function in order to extract the appropriate style, e.g.
  choice = askStyle(validFaces);
  if giveItem(item, -1) then
  	setStyle(selectChoice(validFaces, choice));
