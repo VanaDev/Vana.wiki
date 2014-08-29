@@ -1,0 +1,13 @@
+=== setMaxSkillLevel ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#skill-exports|Skill Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* skillId: number
+* maxSkillLevel: number
+
+'''Notes''': Sets the max level of the specified skill for the current player.
