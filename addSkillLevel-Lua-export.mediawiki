@@ -1,0 +1,14 @@
+=== addSkillLevel ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#skill-exports|Skill Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* skillId: number
+* skillLevel: number
+* Optional - maxLevel: number
+
+'''Notes''': Adds the specified number of levels to a skill. if the player does not have the skill, it behaves as though the player has 0 points in the skill. If the optional max level argument is specified, this export will also set the max level of the skill.
