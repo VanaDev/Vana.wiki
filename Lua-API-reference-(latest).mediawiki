@@ -67,6 +67,11 @@
 * [[getPianusChannels Lua export|getPianusChannels]]
 * [[getPinkBeanChannels Lua export|getPinkBeanChannels]]
 * [[getZakumChannels Lua export|getZakumChannels]]
+* [[isHorntailChannel Lua export|isHorntailChannel]]
+* [[isPapChannel Lua export|isPapChannel]]
+* [[isPianusChannel Lua export|isPianusChannel]]
+* [[isPinkBeanChannel Lua export|isPinkBeanChannel]]
+* [[isZakumChannel Lua export|isZakumChannel]]
 
 === Buddy Exports ===
 * [[addBuddySlots Lua export|addBuddySlots]]
@@ -77,11 +82,6 @@
 * [[getChannel Lua export|getChannel]]
 * [[getChannelVariable Lua export|getChannelVariable]]
 * [[getWorld Lua export|getWorld]]
-* [[isHorntailChannel Lua export|isHorntailChannel]]
-* [[isPapChannel Lua export|isPapChannel]]
-* [[isPianusChannel Lua export|isPianusChannel]]
-* [[isPinkBeanChannel Lua export|isPinkBeanChannel]]
-* [[isZakumChannel Lua export|isZakumChannel]]
 * [[setChannelVariable Lua export|setChannelVariable]]
 * [[showChannelMessage Lua export|showChannelMessage]]
 
