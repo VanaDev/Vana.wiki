@@ -1,0 +1,13 @@
+=== playMinigameSound ===
+'''Script Type(s)''': [[Lua-API-reference-(latest)#all-lua-scripts|All Lua Scripts]]
+
+'''Category''': [[Lua-API-reference-(latest)#effect-exports|Effect Exports]]
+
+'''Return(s)''':
+* N/A
+
+'''Argument(s)''':
+* effect: string
+* Optional - mapId: number
+
+'''Notes''': Sends the specified effect to the current map if the mapId argument is omitted, otherwise to the specified map.
