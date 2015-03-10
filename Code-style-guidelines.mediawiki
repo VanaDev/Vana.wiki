@@ -82,12 +82,19 @@ We have type aliases for many of the standard library types so as to not affect 
 Do not use typedef if it can be avoided. Use using aliases if at all possible.
 
 The auto keyword should be avoided unless the type of an expression is already clear for other reasons or really doesn't matter. Examples:
- auto x = 5; // This is bad, it doesn't convey what type the integer should be.
- auto x = reader.get<int32_t>(); // This is good because the type is clear.
- auto &provider = ChannelServer::getInstance().getEquipDataProvider(); // This is okay.
+ // This is bad, it doesn't convey what type the integer should be.
+ auto x = 5;
+
+ // This is good because the type is clear.
+ auto x = reader.get<int32_t>();
+
+ // This is okay.
+ auto &provider = ChannelServer::getInstance().getEquipDataProvider();
  // The type of the provider isn't really important.
  // These never go into packets or anything and the compiler checks all of these anyway.
- auto x = someClass.functionCall(); // This is probably bad.
+
+ // This is probably bad.
+ auto x = someClass.functionCall();
  // We don't know what functionCall's return type is expected to be and the semantic information may be important.
 
 Braces should be present on all conditional expressions, such as if, else, while, for, etc. The only exception is large if/else if/else chains that only do one thing.
