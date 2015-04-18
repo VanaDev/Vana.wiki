@@ -1,6 +1,8 @@
 === Unimplemented Features ===
 An asterisk (*) indicates that the feature has some issue rather than being not implemented at all. Keep in mind that this list currently applies to .75 and there are most certainly features in newer versions that are missing as well.
 
+These items are not ordered in terms of priority or any other particular ordering.
+
 * Support for localization
 * Support for multiple versions
 * NPCs
