@@ -3,8 +3,9 @@ An asterisk (*) indicates that the feature has some issue rather than being not 
 
 These items are not ordered in terms of priority or any other particular ordering.
 
-* Support for localization
 * Support for multiple versions
+* Support for multiple locales
+* Support for internationalization
 * NPCs
 ** Beauty NPCs
 ** Item synthesizer NPCs
