@@ -1,4 +1,5 @@
 === Common ===
+<code>test</code>
 There should not be more than one consecutive blank line.
 
 Functions do not have any newlines before code or after the last line of code.
@@ -81,6 +82,8 @@ We have type aliases for many of the standard library types so as to not affect 
 
 Do not use typedef if it can be avoided. Use using aliases if at all possible.
 
+Type aliases should probably go in Types.hpp unless there's a compelling reason not to.
+
 The auto keyword should be avoided unless the type of an expression is already clear for other reasons or really doesn't matter. Examples:
  // This is bad, it doesn't convey what type the integer should be.
  auto x = 5;
@@ -159,5 +162,7 @@ Inheritance should mostly be avoided. This is an endemic problem in the code rig
 If possible, represent numeric constants as symbolic names in the source. The Common/Game Constants folder has a large set of predefined constants.
 
 Avoid getter/setter properties in class design if possible.
+
+Within class declarations, public access is preferred to go first with protected and private going after.
 
 Intentional fallthrough in a switch should be marked by a comment to convey intent.
