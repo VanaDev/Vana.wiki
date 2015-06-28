@@ -8,7 +8,7 @@
 # ''Restart Visual Studio at this point if you already had it open''
 # ''[[Download and run the queries from MCDB 4.3 for .75|https://mega.co.nz/#!ywZkzYgJ!fEHKa13t_Yo202DCI3JaAEuGbbIUaUD7CQW5nUA1OL4]]''
 # ''Create your Vana database via query or query browser''
-# ''Modify [[connection_properties.lua#inter_password|inter_password]] in [[connection_properties.lua|/conf/connection_properties.lua]].''<br/>This is required so that it's much more difficult for a rogue server to connect to your servers and see everything.
+# ''Modify [[connection_properties.lua#inter_password|inter_password]] and [[connection_properties.lua#inter_salt|inter_salt]] in [[connection_properties.lua|/conf/connection_properties.lua]].''<br/>This is required so that it's much more difficult for a rogue server to connect to your servers and see everything.
 # ''Configure [[database.lua|/conf/database.lua]] appropriately to connect to your MySQL database''<br/>There is a '''database.lua.sample''' file provided to show the format it uses. The information must be filled out appropriately and the file must be saved as '''database.lua'''.
 # ''Do '''NOT''' execute the queries in the '''/sql/''' folder''<br/>Vana will do this on its own.
 # ''Build the Vana solution provided with Visual Studio 2013''
