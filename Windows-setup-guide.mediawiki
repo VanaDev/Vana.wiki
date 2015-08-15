@@ -11,7 +11,7 @@
 # ''Create your Vana database via query or query browser''<br/>Run SQL such as: <code>CREATE DATABASE `vana`</code>
 # ''Configure [[database.lua|/conf/database.lua]] appropriately to connect to your MySQL database''<br/>There is a '''database.lua.sample''' file provided to show the format it uses. The information must be filled out appropriately and the file must be saved as '''database.lua'''.
 # ''Do '''NOT''' execute the queries in the '''/sql/''' folder''<br/>Vana will do this on its own.
-# ''Build the Vana solution provided with Visual Studio 2013''
+# ''Build the Vana solution provided with Visual Studio 2015''
 # ''The order to run the applications is LoginServer -> WorldServer(s) -> ChannelServer(s)''
 
 You should now be finished with the initial setup!
