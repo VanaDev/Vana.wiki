@@ -1,0 +1,4 @@
+Puts extra information after the current salt.
+
+=== Arguments ===
+* [[Lua bytestring|bytestring]]: Indicates what value should be appended to the current salt.
