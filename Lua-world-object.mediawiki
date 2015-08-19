@@ -100,7 +100,7 @@
 === rates ===
 '''Required''': No
 
-'''Type''': [[Lua rates objects|rates object]]
+'''Type''': [[Lua rates object|rates object]]
 
 '''Notes''': Determines the rates for the world. Default values are all 1.
 
