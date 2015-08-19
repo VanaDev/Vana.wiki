@@ -1,0 +1,4 @@
+Reverses the ordering of the bytes in the salt.
+
+=== Arguments ===
+N/A
