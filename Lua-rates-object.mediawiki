@@ -1,0 +1,38 @@
+== Example Rates Object ==
+
+ rates = {
+ 	["mob_exp"] = 500,
+ 	["quest_exp"] = 500,
+ 	["mob_meso"] = 500,
+ 	["drop_rate"] = 500,
+ };
+
+== Properties ==
+
+=== mob_exp ===
+'''Required''': No
+
+'''Type''': number
+
+'''Notes''': Multiplies the experience gained from mobs. Default value is 1.
+
+=== quest_exp ===
+'''Required''': No
+
+'''Type''': number
+
+'''Notes''': Multiplies the experience gained from quests. Default value is 1.
+
+=== mob_meso ===
+'''Required''': No
+
+'''Type''': number
+
+'''Notes''': Multiplies the mesos dropped by mobs. This does not affect the quantity of drops, only the meso values of the existing drops. Default value is 1.
+
+=== drop_rate ===
+'''Required''': No
+
+'''Type''': number
+
+'''Notes''': Multiplies the rate at which items are dropped. This does not affect the quantity of drops, only the prevalence of dropped items. Default value is 1.
