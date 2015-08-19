@@ -39,4 +39,4 @@
 
 '''Type''': uint32 or [[Lua min/max object|min/max object]]
 
-'''Notes''': Changes how large the generated salts will be. Changing this value does not require resetting anything. If specified as a [[Lua min/max object|min/max object]], both min and max are required.
+'''Notes''': Changes how large the generated salts will be. Changing this value does not require resetting anything. If specified as a [[Lua min/max object|min/max object]], both min and max are required. If specified as a number, 0 means "use a predefined random min and max."
