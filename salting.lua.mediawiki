@@ -14,7 +14,6 @@
 
 === Salt Modify Policy ===
 * [[system_salt_modify_xor_byte]]
-* [[-- The first parameter indicates the value]]
 * [[system_salt_modify_xor]]
 * [[system_salt_modify_bit_rotate]]
 * [[system_salt_modify_overall_bit_rotate]]
