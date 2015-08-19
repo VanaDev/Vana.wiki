@@ -1,0 +1,1 @@
+Turns the remainder of the salt into another iteration of application with the same parameters.
