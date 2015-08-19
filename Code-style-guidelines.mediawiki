@@ -13,11 +13,11 @@ Tabs are used for indentation, not spaces.
 
 There is no hard or soft character limit, but try as much as possible to keep lines terse and readable. Usually, long lines can be broken up. In the case where a long line is broken up, continuation with a single tab is the preferred method of indentation. For example:
   Item f = GameLogicUtilities::isEquip(itemId) ?
- 	Item(ChannelServer::getInstance().getEquipDataProvider(),
+ 	Item{ChannelServer::getInstance().getEquipDataProvider(),
  		itemId,
  		Items::StatVariance::Normal,
- 		player != nullptr && player->hasGmBenefits()) :
- 	Item(itemId, amount);
+ 		player != nullptr && player->hasGmBenefits()} :
+ 	Item{itemId, amount};
 
 There should not be a newline at the end of the file.
 
@@ -102,7 +102,7 @@ The <code>auto</code> keyword should be avoided unless the type of an expression
 Braces should be present on all conditional expressions, such as <code>if</code>, <code>else</code>, <code>while</code>, <code>for</code>, etc. The only exception is large <code>if</code>/<code>else if</code>/<code>else</code> chains that only do one thing.
 
 Opening braces do not have their own lines with two exceptions:
-* Constructors
+* Constructor bodies
 * Arbitrary scopes (since there's nothing to put before an arbitrary scope, this one is more by necessity)
 
 Closing braces always have their own line with one exception: An opening brace and a closing brace are present in the same line.
@@ -117,6 +117,8 @@ Access labels are aligned with the class declaration level. <code>switch</code> 
 
 The <code>auto</code> function declaration style should be used.
  auto func(args) -> return_type
+
+Braced initialization is preferred unless there is a strong reason to avoid it.
 
 Member variables use a prefix of m_ and camelCaseNaming. Function arguments, local variables, etc. use camelCaseNaming. Private static variables should use a prefix of s_.
 
@@ -164,4 +166,4 @@ Avoid getter/setter properties in class design if possible.
 
 Within class declarations, <code>public</code> access is preferred to go first with <code>protected</code> and <code>private</code> going after.
 
-Intentional fallthrough in a switch should be marked by a comment to convey intent.
+Intentional fallthrough in a switch should be marked by a comment to convey intent. Additionally, odd blank code should be noted as intentional via comment.
