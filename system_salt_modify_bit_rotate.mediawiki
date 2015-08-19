@@ -1,0 +1,4 @@
+Right rotates the bits of every byte within the salt by the specified offset.
+
+=== Arguments ===
+* number: Indicates how many times the bits should be rotated. Only 1-7 are useful values.
