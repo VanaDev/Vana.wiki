@@ -15,4 +15,10 @@
 
 You should now be finished with the initial setup!
 
-In order to connect, you will also have to give yourself an account in the database. In order to allow others to connect, you will have to configure [[connection_properties.lua|/conf/connection_properties.lua]]. The [[connection_properties.lua#external_ip|external_ip variable]] will need the appropriate information to expose your server to the world. You may also wish to [[Configuration|learn more about configuration]].
+In order to connect, you will also have to give yourself an account in the database.
+
+In order to allow others to connect, you will have to configure [[connection_properties.lua|/conf/connection_properties.lua]]. The [[connection_properties.lua#external_ip|external_ip variable]] will need the appropriate information to expose your server to the world.
+
+It is '''strongly recommended''' to learn more about customizing [[salting.lua|/conf/salting.lua]] before you start getting users into the system.
+
+You may also wish to [[Configuration|learn more about configuration]] in general.
