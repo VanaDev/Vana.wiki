@@ -1,11 +1,11 @@
+'''All''' replacement identifiers are case-sensitive.
+
 * %yy = short year (99, 00, 10)
 * %YY = long year (1999, 2000, 2010)
 * %mm = integer month (1, 2, 12)
 * %MM = integer month (01, 02, 12)
 * %oo = string month (Jan, Feb, Dec)
 * %OO = string month (January, February, December)
-'''All''' replacement identifiers are case-sensitive.
-
 * %dd = integer date (1, 2, 30)
 * %DD = integer date (01, 02, 30)
 * %aa = string date (Mon, Tues, Sat)
