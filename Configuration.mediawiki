@@ -3,4 +3,5 @@
 * [[database.lua]]
 * [[logger.lua]]
 * [[loginserver.lua]]
+* [[salting.lua]]
 * [[worlds.lua]]
