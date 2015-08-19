@@ -1,0 +1,4 @@
+Rotates all bytes at the byte level within the salt by the specified offset.
+
+=== Arguments ===
+* number: Indicates the new start point for the salt sequence.
