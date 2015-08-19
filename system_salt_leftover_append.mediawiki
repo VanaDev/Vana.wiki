@@ -1,0 +1,1 @@
+Appends the full remainder of the salt to the end of the existing text.
