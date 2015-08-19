@@ -1,0 +1,4 @@
+Applies the salt to the end of the plaintext.
+
+=== Arguments ===
+N/A
