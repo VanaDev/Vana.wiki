@@ -4,6 +4,6 @@ Indicates a specific set of indexes to replace and values to replace with.
 * table of number keys and [[Lua bytechar|bytechar]] replacements: Indicates which indexes to replace and what to replace them with. e.g.
  {
  	[3] = 35,
-	[4] = "b",
-	[16] = 99,
+ 	[4] = "b",
+ 	[16] = 99,
  }
