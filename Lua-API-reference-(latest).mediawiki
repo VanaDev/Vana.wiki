@@ -4,7 +4,6 @@
 * [[system_lua_version_major environment variable|system_lua_version_major]]
 * [[system_lua_version_minor environment variable|system_lua_version_minor]]
 * [[system_lua_version environment variable|system_lua_version]]
-* [[system_environment_id environment variable|system_environment_id]]
 * [[system_player_id environment variable|system_player_id]]
 * [[system_script environment variable|system_script]]
 * [[system_path environment variable|system_path]]
