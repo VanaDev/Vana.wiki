@@ -1,6 +1,6 @@
 == Example Min/Max Object ==
 
- obj = {
+ range = {
  	["min"] = 0,
  	["max"] = 10,
  };
