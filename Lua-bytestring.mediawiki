@@ -1,0 +1,1 @@
+A value that can be a Lua string or it can be a keyless table of integer values between 0 and 255.
