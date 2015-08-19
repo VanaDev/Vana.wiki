@@ -1,0 +1,4 @@
+Reverses the bits in each byte of the salt.
+
+=== Arguments ===
+N/A
