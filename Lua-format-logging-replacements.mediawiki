@@ -1,0 +1,5 @@
+* %orig = server name
+* %e = event raised
+* %t = time raised (uses time format)
+* %id = additional identifier to clarify the entry
+* %msg = log message
