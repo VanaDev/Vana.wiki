@@ -1,0 +1,4 @@
+Divides each byte of the current salt with the specified number.
+
+=== Arguments ===
+* number: Indicates how much to divide each byte of the current salt with.
