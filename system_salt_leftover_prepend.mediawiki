@@ -1,0 +1,1 @@
+Prepends the full remainder of the salt to the beginning of the existing text.
