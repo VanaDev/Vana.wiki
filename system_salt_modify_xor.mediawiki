@@ -1,0 +1,4 @@
+Performs a xor byte-by-byte between the current salt and the argument. It stops once it runs out of argument or salt.
+
+=== Arguments ===
+* [[Lua bytestring|bytestring]]: Indicates what value should be xor'd with the current salt.
