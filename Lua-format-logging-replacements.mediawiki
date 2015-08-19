@@ -1,3 +1,5 @@
+'''All''' replacement identifiers are case-sensitive.
+
 * %orig = server name
 * %e = event raised
 * %t = time raised (uses time format)
