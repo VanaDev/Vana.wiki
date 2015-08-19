@@ -21,7 +21,7 @@
 
 '''Type''': string
 
-'''Notes''': Describes the format that %t expands to.
+'''Notes''': Describes the format that %t expands to. Supports [[Lua time replacements]].
 
 === channel ===
 '''Required''': Yes
