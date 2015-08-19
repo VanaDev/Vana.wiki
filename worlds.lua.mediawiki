@@ -1,0 +1,13 @@
+== Available Constants ==
+* system_ribbon_none
+* system_ribbon_event
+* system_ribbon_new
+* system_ribbon_hot
+
+== Configuration ==
+=== worlds ===
+'''Required''': Yes
+
+'''Type''': table of [[Lua world object|world objects]]
+
+'''Notes''': Describes all of the worlds.
