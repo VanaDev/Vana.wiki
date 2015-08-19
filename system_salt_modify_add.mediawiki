@@ -1,0 +1,4 @@
+Adds the specified number to each byte of the current salt.
+
+=== Arguments ===
+* number: Indicates how much to add to each byte of the current salt.
