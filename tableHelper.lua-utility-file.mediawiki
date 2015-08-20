@@ -86,6 +86,25 @@
  	return makeChoiceData((key + 1) .. " : " .. value, {value});
  end);
 
+=== extend ===
+'''Return(s)''':
+* tbl: table
+
+'''Argument(s)''':
+* Varargs - listOfTables: any
+
+'''Notes''': Takes all of the keys from the specified tables and lumps them into a single table. The behavior if the same key is found is to take the "most recent" (as defined by the order of the arguments) value. That is, it will overwrite the existing value. Tables are queried in order from left argument to right argument.
+
+'''Usage''':
+ function getOrDefault(props)
+ 	return extend({
+ 		["min"] = 0,
+ 		["max"] = 100,
+ 	}, props);
+ end
+ tbl1 = getOrDefault(); -- min 0, max 100
+ tbl2 = getOrDefault({ ["max"] = 200 }); -- min 0, max 200
+
 === findValue ===
 '''Return(s)''':
 * found: boolean
