@@ -74,13 +74,6 @@
 
 '''Type''': uint8
 
-'''Notes''': A value between 1 and 20 that indicates how many channels the world is expected to have.
-
-=== channels ===
-'''Required''': No
-
-'''Type''': uint8
-
 '''Notes''': A value between 1 and 20 that indicates how many channels the world is expected to have. Default value is 19.
 
 === ribbon ===
