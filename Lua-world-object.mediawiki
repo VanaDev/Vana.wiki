@@ -12,6 +12,8 @@
  		["quest_exp"] = 1,
  		["mob_meso"] = 1,
  		["drop_rate"] = 1,
+ 		["global_drop_rate"] = -1,
+ 		["global_drop_meso"] = -1,
  	},
  	["max_characters"] = 6,
  	["default_characters"] = 3,
@@ -95,7 +97,7 @@
 
 '''Type''': [[Lua rates object|rates object]]
 
-'''Notes''': Determines the rates for the world. Default values are all 1.
+'''Notes''': Determines the rates for the world. Default values are all 1 for non-global rates. Global rates default to -1 (implying that they should be taken from the regular rates).
 
 === max_characters ===
 '''Required''': No
