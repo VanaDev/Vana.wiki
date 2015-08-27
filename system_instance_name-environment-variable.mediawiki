@@ -3,6 +3,8 @@
 
 '''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
 
+'''API Version(s)''': [[Lua API reference (latest)|1.0.0]] to [[Lua API reference (latest)|current]]
+
 '''Type''': string
 
 '''Notes''': If there is an instance associated with a script, this will contain the name of the instance. An instance will be associated with a script in the cases where a player triggers a script and the player is associated to an instance or if the script is an instance script.
