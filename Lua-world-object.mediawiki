@@ -97,7 +97,7 @@
 
 '''Type''': [[Lua rates object|rates object]]
 
-'''Notes''': Determines the rates for the world. Default values are all 1 for non-global rates. Global rates default to -1 (implying that they should be taken from the regular rates).
+'''Notes''': Determines the rates for the world. Default values are all 1 for non-global rates. Global rates default to -1 (suggesting that the regular rates should be used).
 
 === max_characters ===
 '''Required''': No
