@@ -6,4 +6,6 @@
 
 '''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
 
-'''Notes''': Lists all portals on the map with script information where applicable and destination information otherwise. If the portal filter argument is specified, it will only return information for portals which exactly match the given filter. "tp" and "sp" represent the game's labels for Mystic Door and spawn portals respectively. If the portal filter is not specified, it will show all portals except Mystic Door and spawn portals.
+'''Notes''': Lists all portals on the map with script information where applicable and destination information otherwise. If no map string or ID is specified, the current map is used.
+
+If the portal filter argument is specified, it will only return information for portals which exactly match the given filter. "tp" and "sp" represent the game's labels for Mystic Door and spawn portals respectively. If the portal filter is not specified, it will show all portals except Mystic Door and spawn portals.
