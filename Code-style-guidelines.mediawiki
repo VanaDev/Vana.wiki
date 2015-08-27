@@ -159,15 +159,16 @@ Avoid raw pointers if possible. There are lots of these littered around the code
 Do not write singletons. There are 4 left and I am eventually going to eliminate all of them.
 
 Namespaces should introduce a block of indentation in header files. In implementation files, all wrapping namespaces should be stacked, introduce no indentation, and include newlines before and after the contained code. For example:
- namespace Vana {
- namespace Packets {
- namespace Code {
- 	
- 	// ...
- 	
- }
- }
- }
+<code>namespace Vana {
+namespace Packets {
+namespace Code {
+
+	// ...
+	
+}
+}
+}</code>
+
 The exception to the indentation rule is if there is a namespace designed to contain information specifically for that implementation file, in which case, the namespace will introduce a level of indentation.
 
 Inheritance should mostly be avoided. This is an endemic problem in the code right now and eventually I'm going to refactor it almost completely out. Inheritance in general is for is-a relationships. This causes problems when you apply it to things like <code>Player</code>. <code>Player</code> is a connection right now, instead of having a connection. Which means that once that connection closes, the <code>Player</code> is gone. It's imperative to be able to control this at a finer level of granularity. However, it makes sense for things like <code>AbstractServer</code>.
