@@ -161,8 +161,10 @@ Do not write singletons. There are 4 left and I am eventually going to eliminate
 Namespaces should introduce a block of indentation in header files. In implementation files, all wrapping namespaces should be stacked, introduce no indentation, and include newlines before and after the contained code. For example:
  namespace Vana {
  namespace Packets {
- namespace Code {<br/>
- 	// ...<br/>
+ namespace Code {
+ 	//
+ 	// ...
+ 	//
  }
  }
  }
