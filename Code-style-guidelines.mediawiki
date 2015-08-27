@@ -12,7 +12,7 @@ Tabs are used for indentation, not spaces.
 '''TODO FIXME''' is the token I use to convey something that needs to be done.
 
 There is no hard or soft character limit, but try as much as possible to keep lines terse and readable. Usually, long lines can be broken up. In the case where a long line is broken up, continuation with a single tab is the preferred method of indentation. For example:
-  Item f = GameLogicUtilities::isEquip(itemId) ?
+ Item f = GameLogicUtilities::isEquip(itemId) ?
  	Item{ChannelServer::getInstance().getEquipDataProvider(),
  		itemId,
  		Items::StatVariance::Normal,
