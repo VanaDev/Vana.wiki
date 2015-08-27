@@ -3,6 +3,8 @@
 
 '''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
 
+'''API Version(s)''': [[Lua API reference (latest)|1.0.0]] to [[Lua API reference (latest)|current]]
+
 '''Type''': number
 
 '''Notes''': A constant value that indicates to the C++ side what the desired return type of a variables-type export such as [[getPlayerVariable Lua export]] is.
