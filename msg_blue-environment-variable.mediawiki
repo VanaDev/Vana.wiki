@@ -3,6 +3,8 @@
 
 '''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
 
+'''API Version(s)''': [[Lua API reference (latest)|1.0.0]] to [[Lua API reference (latest)|current]]
+
 '''Type''': number
 
 '''Notes''': A constant value that represents the blue form of messaging.
