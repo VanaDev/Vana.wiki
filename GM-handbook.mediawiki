@@ -23,6 +23,9 @@ Some examples:
  Search for 'spider'
  9400545 : Wolf Spider
 
+=== Finding Players On a Map ===
+The [[listplayers GM command]] allows you to query a map and tell you its players and some information about them. The names are all in uppercase so you can tell the difference between I, L, 1, etc. It tells you their party ID if they have one (and consequently, which players on the map are a part of that same party), their HP in real terms and as a percentage, and their positioning information. This allows you to determine whether players are partying with hackers, whether someone is hacking, or if they're hacking and you can't find them, it will tell you their information. This command is vital to management.
+
 === GM Hide ===
 When in GM hide, you will not control any monsters. This means that maps will look eerie and silent. It also means that players cannot detect your presence through the packets unlike GMS. They will be able to if you're damaging monsters, so it is recommended to avoid that.
 
