@@ -162,9 +162,9 @@ Namespaces should introduce a block of indentation in header files. In implement
  namespace Vana {
  namespace Packets {
  namespace Code {
- 	//
- 	// ...
- 	//
+ //
+ // ... code goes here
+ //
  }
  }
  }
