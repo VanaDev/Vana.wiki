@@ -1,5 +1,5 @@
 === Terminology ===
-"Instances" are what I call exclusive collections of events and data. In game terms, these are all instances:
+"Instances" are what Vana uses to refer to exclusive collections of events and data. In game terms, these are all instances:
 * Minidungeons
 * Party quests
 * Competitive quests (e.g. Monster Carnival)
