@@ -1,4 +1,4 @@
-1.0.0 - Covers commits up to r3503
+1.0.0 - Covers all commits from r3504
 
 == All Lua Scripts ==
 === Environment Variables ===
