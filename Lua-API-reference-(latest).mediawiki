@@ -269,9 +269,11 @@
 * [[setQuestData Lua export|setQuestData]]
 
 === Rate Exports ===
+* [[getDropMeso Lua export|getDropMeso]]
 * [[getDropRate Lua export|getDropRate]]
 * [[getExpRate Lua export|getExpRate]]
-* [[getMesoRate Lua export|getMesoRate]]
+* [[getGlobalDropMeso Lua export|getGlobalDropMeso]]
+* [[getGlobalDropRate Lua export|getGlobalDropRate]]
 * [[getQuestExpRate Lua export|getQuestExpRate]]
 
 === Skill Exports ===
