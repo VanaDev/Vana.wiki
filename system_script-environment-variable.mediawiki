@@ -3,6 +3,8 @@
 
 '''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
 
+'''API Version(s)''': [[Lua API reference (latest)|1.0.0]] to [[Lua API reference (latest)|current]]
+
 '''Type''': string
 
 '''Notes''': Contains the file name of the executing script. For example, if the full URI is ''/scripts/npc/levelUP.lua'', the system_script value will be ''levelUP.lua''.
