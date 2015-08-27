@@ -3,6 +3,8 @@
 
 '''Category''': [[Lua-API-reference-(latest)#environment-variables|Environment Variables]]
 
+'''API Version(s)''': [[Lua API reference (latest)|1.0.0]] to [[Lua API reference (latest)|current]]
+
 '''Type''': number
 
 '''Notes''': If a player triggers a script, this value contains the player's identifier. This is used to deliver player-sensitive results. For example, the [[getMap Lua export]] uses this value to return the player's map.
