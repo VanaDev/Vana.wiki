@@ -165,9 +165,9 @@ namespace Code <nowiki>{</nowiki>
 
 	// ...
 	
-}
-}
-}</pre>
+<nowiki>}</nowiki>
+<nowiki>}</nowiki>
+<nowiki>}</nowiki></pre>
 
 The exception to the indentation rule is if there is a namespace designed to contain information specifically for that implementation file, in which case, the namespace will introduce a level of indentation.
 
