@@ -16,6 +16,7 @@
 * [[listmobs GM command|listmobs]]
 * [[listnpcs GM command|listnpcs]]
 * [[listportals GM command|listportals]]
+* [[listplayers GM command|listplayers]]
 * [[listreactors GM command|listreactors]]
 * [[music GM command|music]]
 * [[summon GM command|spawn]]
