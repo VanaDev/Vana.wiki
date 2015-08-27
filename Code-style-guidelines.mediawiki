@@ -159,15 +159,13 @@ Avoid raw pointers if possible. There are lots of these littered around the code
 Do not write singletons. There are 4 left and I am eventually going to eliminate all of them.
 
 Namespaces should introduce a block of indentation in header files. In implementation files, all wrapping namespaces should be stacked, introduce no indentation, and include newlines before and after the contained code. For example:
-<pre>namespace Vana <nowiki>{</nowiki>
-namespace Packets <nowiki>{</nowiki>
-namespace Code <nowiki>{</nowiki>
-
-	// ...
-	
-<nowiki>}</nowiki>
-<nowiki>}</nowiki>
-<nowiki>}</nowiki></pre>
+ namespace Vana {
+ namespace Packets {
+ namespace Code {<br/>
+ 	// ...<br/>
+ }
+ }
+ }
 
 The exception to the indentation rule is if there is a namespace designed to contain information specifically for that implementation file, in which case, the namespace will introduce a level of indentation.
 
