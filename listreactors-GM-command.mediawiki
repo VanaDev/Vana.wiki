@@ -6,4 +6,4 @@
 
 '''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
 
-'''Notes''': Lists all the reactors on the map with script information where applicable.
+'''Notes''': Lists all the reactors on the map with script information where applicable. If no map string or ID is specified, the current map is used.
