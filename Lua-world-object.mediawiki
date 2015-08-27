@@ -10,8 +10,8 @@
  	["rates"] = {
  		["mob_exp"] = 1,
  		["quest_exp"] = 1,
- 		["mob_meso"] = 1,
  		["drop_rate"] = 1,
+ 		["drop_meso"] = 1,
  		["global_drop_rate"] = -1,
  		["global_drop_meso"] = -1,
  	},
