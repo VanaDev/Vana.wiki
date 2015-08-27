@@ -29,6 +29,7 @@ GM levels are simple. If you're a level 2 GM, you can access commands for GM lev
 * [[level GM command|level]]
 * [[listmobs GM command|listmobs]]
 * [[listnpcs GM command|listnpcs]]
+* [[listplayers GM command|listplayers]]
 * [[listportals GM command|listportals]]
 * [[listreactors GM command|listreactors]]
 * [[lookup GM command|lookup]]
