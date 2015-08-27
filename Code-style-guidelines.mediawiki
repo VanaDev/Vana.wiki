@@ -158,14 +158,11 @@ Avoid raw pointers if possible. There are lots of these littered around the code
 
 Do not write singletons. There are 4 left and I am eventually going to eliminate all of them.
 
-Namespaces should introduce a block of indentation in header files. In implementation files, all wrapping namespaces should be stacked, introduce no indentation, and include newlines before and after the contained code, e.g.
-
+Namespaces should introduce a block of indentation in header files. In implementation files, all wrapping namespaces should be stacked, introduce no indentation, and include newlines before and after the contained code. For example:
  namespace Vana {
  namespace Packets {
  namespace Code {
- 
  	// ...
- 
  }
  }
  }
