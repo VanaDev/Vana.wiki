@@ -1,3 +1,5 @@
+1.0.0 - Covers commits up to r3503
+
 == All Lua Scripts ==
 === Environment Variables ===
 * [[system_environment_id environment variable|system_environment_id]]
