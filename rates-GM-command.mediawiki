@@ -2,8 +2,10 @@
 
 '''Category''': [[GM-command-reference#management|Management]]
 
-'''[[GM command syntax|Syntax]]''': <nowiki><${view | mobexp | mobmeso | questexp | drop}> [#new rate]</nowiki>
+'''[[GM command syntax|Syntax]]''': <nowiki><${view | set | reset> <${mobexp | questexp | drop | dropmeso | globaldrop | globaldropmeso}> [#new rate]</nowiki>
 
 '''Default GM level''': [[GM-command-reference-by-level#gm-level-1|1]]
 
-'''Notes''': Allows the viewing or setting of rates on the current world. If new rate is unspecified, it defaults to 1.
+'''Notes''': Allows the viewing, setting, or resetting of rates on the current world. The type argument is only required for the set action. view and reset can be done all at once or filtered by the type argument.
+
+If new rate is unspecified for the set action, it defaults to 1 (or -1 in the case of global rates).
