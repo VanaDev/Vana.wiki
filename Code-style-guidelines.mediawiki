@@ -71,7 +71,11 @@ When using the [[addText Lua export]], please try to keep sentences and calls 1:
 === C++ style ===
 All C++ implementation files use the .cpp extension. All C++ interface files use the .hpp extension.
 
-Copyright header uses /* */ block commenting style. 
+Copyright header uses /* */ block commenting style. There should be no newline between copyright header and file content.
+
+<code>#pragma once</code> is the preferred <code>#include</code> guard. It goes immediately below the copyright header.
+
+In .hpp files, there should be one newline before the <code>#include</code> block. In all files, there should be one newline after.
 
 <code>#include</code> directives in .hpp files go in the following order: Common project includes first, project includes next (e.g. LoginServer), standard headers (e.g. &lt;string&gt;). Library code such as Asio is considered to be in the category of standard headers (e.g. &lt;asio.h&gt;).
 
