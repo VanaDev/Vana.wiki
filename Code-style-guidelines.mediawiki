@@ -73,6 +73,12 @@ All C++ implementation files use the .cpp extension. All C++ interface files use
 
 Copyright header uses /* */ block commenting style. 
 
+<code>#include</code> directives in .hpp files go in the following order: Common project includes first, project includes next (e.g. LoginServer), system headers.
+
+<code>#include</code> directives in .cpp files go in the same order with one exception: The header that belongs to the .cpp file. This is specified first and has no path prefix.
+
+Alphabetical order should be observed for <code>#include</code>s.
+
 Preprocessor tokens all use UPPERCASE_NAMING style with one exception: Compatibility shims. For example, right now, we have a <code>thread_local</code> preprocessor token until <code>thread_local</code> is an officially supported keyword.
 
 Types tend to use PascalCaseNaming style. If the type is basic enough, belongs to the STL, or is intended to work primarily with the STL, it uses underscore_naming style.
@@ -82,6 +88,8 @@ We have type aliases for many of the standard library types so as to not affect 
 Do not use <code>typedef</code> if it can be avoided. Use <code>using</code> aliases if at all possible.
 
 Type aliases should probably go in Types.hpp unless there's a compelling reason not to.
+
+Forward declarations should proceed in alphabetical order. class, enum, enum class, struct. Within each category, alphabetical order should be observed.
 
 The <code>auto</code> keyword should be avoided unless the type of an expression is already clear for other reasons or really doesn't matter. Examples:
  // This is bad, it doesn't convey what type the integer should be.
