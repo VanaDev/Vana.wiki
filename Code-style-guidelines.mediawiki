@@ -73,7 +73,7 @@ All C++ implementation files use the .cpp extension. All C++ interface files use
 
 Copyright header uses /* */ block commenting style. 
 
-<code>#include</code> directives in .hpp files go in the following order: Common project includes first, project includes next (e.g. LoginServer), standard headers (e.g. <string>).
+<code>#include</code> directives in .hpp files go in the following order: Common project includes first, project includes next (e.g. LoginServer), standard headers (e.g. &lt;string&gt;).
 
 <code>#include</code> directives in .cpp files go in the same order with one exception: The header that belongs to the .cpp file. This is specified first and has no path prefix.
 
