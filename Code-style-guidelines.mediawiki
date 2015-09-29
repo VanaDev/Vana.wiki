@@ -73,11 +73,11 @@ All C++ implementation files use the .cpp extension. All C++ interface files use
 
 Copyright header uses /* */ block commenting style. 
 
-<code>#include</code> directives in .hpp files go in the following order: Common project includes first, project includes next (e.g. LoginServer), standard headers (e.g. &lt;string&gt;).
+<code>#include</code> directives in .hpp files go in the following order: Common project includes first, project includes next (e.g. LoginServer), standard headers (e.g. &lt;string&gt;). Library code such as Asio is considered to be in the category of standard headers (e.g. &lt;asio.h&gt;).
 
 <code>#include</code> directives in .cpp files go in the same order with one exception: The header that belongs to the .cpp file. This is specified first and has no path prefix.
 
-Alphabetical order should be observed for <code>#include</code>s.
+Alphabetical order should be observed for <code>#include</code>s. Project-specific includes should use the <code>#include "Project/File.hpp"</code> style. Standard headers should use <code>#include <string></code> style.
 
 Preprocessor tokens all use UPPERCASE_NAMING style with one exception: Compatibility shims. For example, right now, we have a <code>thread_local</code> preprocessor token until <code>thread_local</code> is an officially supported keyword.
 
