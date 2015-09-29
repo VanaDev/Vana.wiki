@@ -89,7 +89,7 @@ Do not use <code>typedef</code> if it can be avoided. Use <code>using</code> ali
 
 Type aliases should probably go in Types.hpp unless there's a compelling reason not to.
 
-Forward declarations should proceed in alphabetical order. class, enum, enum class, struct. Within each category, alphabetical order should be observed.
+Forward declarations should proceed in alphabetical order. class, enum, enum class, namespace, struct, template. Within each category, alphabetical order should be observed.
 
 The <code>auto</code> keyword should be avoided unless the type of an expression is already clear for other reasons or really doesn't matter. Examples:
  // This is bad, it doesn't convey what type the integer should be.
