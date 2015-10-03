@@ -156,7 +156,7 @@ Reference and pointer types in general should be hugging their associated variab
 Typically, <code>const</code> goes before the type. For pointers to <code>const</code>, <code>const</code> goes after the * and before the variable name.
  const MobSkillLevelInfo * const skill
 
-bool should be dispreferred unless "true" or "false" is a valid answer/value based on the name of the thing. enum class is the preferred method of handling these types of things.
+<code>bool</code> should be dispreferred unless "true" or "false" is a valid answer/value based on the name of the thing. enum class is the preferred method of handling these types of things.
 For example:
  isOnGround = true; // Good, because "is" can be answered by "true" or "false"
  if (someFunctionCall()) // Bad, because "someFunctionCall" cannot be answered by "true" or "false"
