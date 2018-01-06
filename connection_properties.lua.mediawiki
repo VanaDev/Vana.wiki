@@ -79,5 +79,5 @@
 
 This means:
 # If the client is localhost, the server should send the IP 127.0.0.1.
-# If the client is on the LAN (129.168.1.xxx), the server should send the IP 192.168.1.2.
+# If the client is on the LAN (_they_ have an IP of 192.168.1.xxx), the server should send the IP 192.168.1.2.
 # Otherwise, the server should send the IP your.wan.ip.
