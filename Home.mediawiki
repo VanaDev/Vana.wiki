@@ -22,6 +22,7 @@
 * [[Contribution information|Contribution Information]]
 * [[Windows library pack|Windows Library Pack]]
 * [[Date and time handling|Date/Time Handling]]
+* [[Documentation updates|Documentation Updates]]
 
 === Server Operator Handbook ===
 * [[Server operator handbook|Useful Information]]
