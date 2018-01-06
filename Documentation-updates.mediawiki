@@ -1,0 +1,8 @@
+=== General ===
+MediaWiki edit mode is used for new pages. A syntax reference will be provided here at a later time.
+
+=== News ===
+Make sure to update both the [[Home|home]] page and the [[News-archive|archive]] with new news items. It's ideal if the home page has 5 or less news items.
+
+=== Lua API ===
+Once a version is finalized, all of the content should be copied and pasted and links to the specific version should be replaced by their finalized counterparts (as opposed to being links to latest).
